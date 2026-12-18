@@ -27,3 +27,13 @@ def build_id_to_char(char_to_id):
             id_to_char[char_to_id[key]] = key 
     return id_to_char
 
+# Step 3 - encode_text
+import numpy as np
+
+def encode_text(text, char_to_id):
+    # TODO: convert the string into a 1D int64 numpy array of token ids using char_to_id
+    x = []
+    for char in text:
+        x.append(char_to_id[char])
+    return np.asarray(x, dtype='int64')
+
