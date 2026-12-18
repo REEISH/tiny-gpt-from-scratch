@@ -37,3 +37,11 @@ def encode_text(text, char_to_id):
         x.append(char_to_id[char])
     return np.asarray(x, dtype='int64')
 
+# Step 4 - decode_ids
+def decode_ids(ids, id_to_char):
+    # TODO: convert a sequence of integer token ids back into the original string
+    original_string = []
+    for idx in ids:
+        original_string.append(id_to_char[idx])
+    return "".join(original_string)
+
