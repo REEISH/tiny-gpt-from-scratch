@@ -17,3 +17,13 @@ def build_char_vocab(text):
             i += 1
     return mapping
 
+# Step 2 - build_id_to_char
+def build_id_to_char(char_to_id):
+    # TODO: invert the char->id dict into an id->char dict for decoding
+    id_to_char = {}
+    keys = char_to_id.keys()
+    for key in keys:
+        if char_to_id[key] not in id_to_char:
+            id_to_char[char_to_id[key]] = key 
+    return id_to_char
+
